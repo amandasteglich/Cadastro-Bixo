@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=Bicho
+comment0.text=\n\ Escreva\ uma\ descri\u00E7\u00E3o\ da\ classe\ Bicho\ aqui.\n\ \n\ @author\ (seu\ nome)\ \n\ @version\ (um\ n\u00FAmero\ da\ vers\u00E3o\ ou\ uma\ data)\n
+comment1.params=nome\ idade\ cor
+comment1.target=Bicho(java.lang.String,\ int,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getNome()
+comment3.params=
+comment3.target=int\ getIdade()
+comment4.params=
+comment4.target=java.lang.String\ getCor()
+comment5.params=nome
+comment5.target=void\ setNome(java.lang.String)
+comment6.params=idade
+comment6.target=void\ setIdade(int)
+comment7.params=cor
+comment7.target=void\ setCor(java.lang.String)
+comment8.params=
+comment8.target=java.lang.String\ toString()
+numComments=9

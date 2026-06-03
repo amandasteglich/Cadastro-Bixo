@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=CadastroBicho
+comment0.text=\n\ Escreva\ uma\ descri\u00E7\u00E3o\ da\ classe\ CadastroBixo\ aqui.\n\ \n\ @author\ (seu\ nome)\ \n\ @version\ (um\ n\u00FAmero\ da\ vers\u00E3o\ ou\ uma\ data)\n
+comment1.params=tamanho
+comment1.target=CadastroBicho(int)
+comment2.params=c
+comment2.target=boolean\ adicionaBicho(Bicho)
+comment3.params=
+comment3.target=void\ mostraTodos()
+comment4.params=
+comment4.target=int\ contaBichos()
+comment5.params=nome
+comment5.target=boolean\ procuraNome(java.lang.String)
+comment6.params=nome
+comment6.target=void\ removeNome(java.lang.String)
+numComments=7
